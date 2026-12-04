@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed
+
+- README rewritten as a short explanatory overview; reference detail moved to docs/.
+- `.gitignore` ignores `.DS_Store`.
+
 ## [0.9.5] - 2026-12-03
 
 ### Fixed
