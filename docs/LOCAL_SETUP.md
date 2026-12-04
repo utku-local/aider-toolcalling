@@ -149,3 +149,10 @@ ask first unless a project sets `"network": {"search": true}`.
 | `aider-agent` behaves like an old version | another `aider-agent` earlier on `PATH`; check `which -a aider-agent` |
 | Heavy swap, everything slow | more than one model server loaded; check `footprint -p` per server and stop the extra one |
 | A stopped server comes back | its plist has `KeepAlive`; the 8081 template has none, so a stop sticks |
+
+## Pointing only aider-agent at mlx_lm
+
+`mlx_lm.server` reuses the cached prompt when a request extends the previous one, which is exactly what agent rounds
+do; `mlx_vlm.server` does not. Measured on the same 27B model, a real task took 237 s instead of 1,060 s. Run an
+`mlx_lm` server on its own port and point only `aider-agent` at it with `~/.aider.agent.model.settings.yml` (same
+model name, `extra_params.api_base` set to that port); plain `aider` keeps using its usual settings.
