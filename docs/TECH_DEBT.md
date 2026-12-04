@@ -5,6 +5,7 @@ Each item says what is known, what evidence exists, and what the next step is, s
 Remove an item when its fix is merged, and add new ones as they are found.
 
 Last updated: 2026-11-19.
+Last reviewed: 2026-12-04 (up to 2143b6a).
 
 ## Open
 
