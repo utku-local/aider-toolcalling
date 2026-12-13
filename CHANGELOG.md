@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed
+
+- README status names 0.9.6 and its layout lists `maintenance/`; `docs/STRUCTURE.md` describes it; tech-debt file rechecked.
+
 ## [0.9.6] - 2026-12-04
 
 ### Changed

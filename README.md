@@ -73,6 +73,7 @@ aider/        the patched package: tool registry, tools, agent coder, command po
 evals/        evaluation tasks, scenarios, scoring and model comparison
 tests/        unit and mocked end-to-end tests
 scripts/      helper scripts for local servers (SearXNG, Coder-Next)
+maintenance/  import of new upstream Aider releases (see docs/UPSTREAM.md)
 docs/         setup, reference and project notes
 ```
 
@@ -88,7 +89,7 @@ More detail:
 
 ## Status
 
-Version 0.9.5. The release history is in [CHANGELOG.md](CHANGELOG.md); open work and known limits are in
+Version 0.9.6. The release history is in [CHANGELOG.md](CHANGELOG.md); open work and known limits are in
 [docs/TECH_DEBT.md](docs/TECH_DEBT.md), so check it before starting something new.
 
 ## License

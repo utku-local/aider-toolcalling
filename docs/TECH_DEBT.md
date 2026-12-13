@@ -5,7 +5,7 @@ Each item says what is known, what evidence exists, and what the next step is, s
 Remove an item when its fix is merged, and add new ones as they are found.
 
 Last updated: 2026-11-19.
-Last reviewed: 2026-12-04 (up to 2143b6a).
+Last reviewed: 2026-12-14 (up to 9bb3106).
 
 ## Open
 
@@ -146,6 +146,11 @@ Last reviewed: 2026-12-04 (up to 2143b6a).
   5. **The verify gate accepts any passing command.** Heretic's before run of api-migration missed a caller, ran "all modules import OK" and was let through. No mechanical rule is known that would catch this without refusing honest checks.
   6. A command that contains `$` other than a trailing exit-status echo is still compound. The exit-status echo, `&& echo OK` and `|| true` tails are dropped before the command runs since 0.9.3, so the tool reports the real exit code; seen live on 2026-11-20 (`python todo.py ... ; echo "EXIT: $?"` ran and returned `exit 2`).
 - **Running the set:** one model at a time, one results file per model, `--resume` to continue. Two models at once drain the battery and push the Mac into swap. Keep the Mac awake with `caffeinate -is`.
+
+### 6. `tests/test_agent_state.py` near the size limit
+
+- **Known:** at 475 lines it is the only file of ours over 450 lines (the upstream files are left out of the count).
+- **Next:** split it by area before adding more cases.
 
 ## Known limits (not planned)
 

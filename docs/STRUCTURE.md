@@ -33,4 +33,5 @@ What each module of the patched `aider` package and the evaluation harness does.
 | `aider/native_tool_compaction.py`, `native_tool_summary.py` | History compaction and one-line result summaries |
 | `evals/` | Evaluation tasks (basic, hard, expert, mined from real commits), metrics and runner |
 | `evals/expert/`, `evals/tasks_expert.py` | Expert task fixtures (prompt, project, hidden check, reference solution) and their loader |
+| `maintenance/import_upstream.py`, `upstream_deps.py` | Import of a new upstream Aider release and its dependency pins (`docs/UPSTREAM.md`) |
 | `tests/` | Unit and mocked end-to-end tests |
