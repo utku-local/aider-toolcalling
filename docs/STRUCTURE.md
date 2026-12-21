@@ -28,10 +28,25 @@ What each module of the patched `aider` package and the evaluation harness does.
 | `aider/native_subtask_report.py`, `native_failure_streak.py` | What a `task` sub-agent really ran, and the note for commands failing with one repeated error |
 | `aider/native_length_cut.py` | Sends back a reply cut off at the output limit instead of ending the request |
 | `aider/native_request_timeout.py` | The agent's request timeout and the rule that a timed-out request is not re-sent |
+| `aider/native_argument_repair.py`, `native_edit_match.py` | Repairs two unambiguous malformed argument shapes; finds an `edit_file` old_string exactly or ignoring trailing whitespace |
+| `aider/native_file_state.py`, `native_sensitive.py` | Which files the agent has read (no blind or stale edits); files that usually hold secrets |
+| `aider/native_documents.py`, `native_tools_spreadsheet.py`, `native_output_spill.py` | Notebooks, PDFs and binaries as text; `read_spreadsheet`; long tool output kept whole in a file with a preview |
+| `aider/native_tools_ask.py`, `coders/native_user_io.py` | The `ask_user` tool; plan approval, plan notes and user replies through Aider's io |
+| `aider/native_tools_websearch.py`, `native_web_policy.py` | `web_search`, and which web requests run without asking |
+| `aider/native_root_cd.py`, `native_stream_guard.py`, `native_thinking.py` | Drops a leading `cd <root> &&`; trims a runaway repeated reply; turns a reasoning model's thinking on or off |
+| `aider/native_loop_options.py`, `native_session_help.py` | Optional tool-loop behaviour in one bundle; the chat-mode commands told to the model |
+| `aider/native_context_summary.py`, `coders/native_context.py` | Model-written summary that replaces old tool rounds when a request grows too long |
+| `aider/native_hooks.py`, `coders/native_hook_setup.py` | User hooks around tool calls from `.aider-agent.json`, run after the user agrees |
+| `aider/native_mcp_client.py`, `native_mcp_http.py`, `coders/native_mcp_setup.py` | MCP client over stdio and Streamable HTTP, and registering the servers' tools |
+| `aider/native_mcp_oauth.py`, `native_mcp_oauth_flow.py` | MCP OAuth with PKCE: the pure steps and the I/O side (discovery, registration, browser, token store) |
+| `aider/native_memory_skills.py` | Project memory and skills the agent can load |
+| `aider/coders/native_rule_offer.py`, `coders/native_tool_log.py` | "Always allow this" offers for approved commands; the JSON Lines audit log of finished operations |
 | `evals/scenarios.py`, `scenario_scoring.py`, `run_scenarios.py`, `compare_models.py` | Behaviour scenarios, their scoring, runner and model comparison |
 | `aider/coders/native_session.py`, `aider/agent_main.py`, `pyproject.toml` | Session save and `--resume`, the `aider-agent` command, packaging |
 | `aider/native_tool_compaction.py`, `native_tool_summary.py` | History compaction and one-line result summaries |
 | `evals/` | Evaluation tasks (basic, hard, expert, mined from real commits), metrics and runner |
+| `evals/run_evals.py`, `tasks_hard.py` | Eval runner (one JSON line per task) and the hard task set |
+| `evals/real_tasks.py`, `real_project.py`, `mine_real_tasks.py` | Real-project tasks from past bug-fix commits: the tasks, their git and test adapter, and the miner |
 | `evals/expert/`, `evals/tasks_expert.py` | Expert task fixtures (prompt, project, hidden check, reference solution) and their loader |
 | `maintenance/import_upstream.py`, `upstream_deps.py` | Import of a new upstream Aider release and its dependency pins (`docs/UPSTREAM.md`) |
 | `tests/` | Unit and mocked end-to-end tests |
