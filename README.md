@@ -89,7 +89,7 @@ More detail:
 
 ## Status
 
-Version 0.9.6. The release history is in [CHANGELOG.md](CHANGELOG.md); open work and known limits are in
+Version 0.9.7. The release history is in [CHANGELOG.md](CHANGELOG.md); open work and known limits are in
 [docs/TECH_DEBT.md](docs/TECH_DEBT.md), so check it before starting something new.
 
 ## License
