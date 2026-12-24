@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.9.7] - 2026-12-24
+
 ### Changed
 
 - `tests/test_agent_state.py` (475 lines) is split: the repeat-guard runs, retry resume and cross-turn tests move to `tests/test_agent_repeats.py`.
