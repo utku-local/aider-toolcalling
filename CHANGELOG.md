@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.9.7] - 2026-12-24
+
+### Changed
+
+- `tests/test_agent_state.py` (475 lines) is split: the repeat-guard runs, retry resume and cross-turn tests move to `tests/test_agent_repeats.py`.
+- `docs/STRUCTURE.md` lists the 28 modules it was missing (MCP, OAuth, hooks, web search, documents, context summary and more) and the eval runner and real-project task modules; `docs/TECH_DEBT.md` drops the finished test-split item, marks the example model settings as propagated and points fixed items at their releases instead of `[Unreleased]`.
+- README status names 0.9.6 and its layout lists `maintenance/`; `docs/STRUCTURE.md` describes it; tech-debt file rechecked.
+
 ## [0.9.6] - 2026-12-04
 
 ### Changed
